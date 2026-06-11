@@ -1,0 +1,9 @@
+@import "@fontsource/bebas-neue/latin-400.css";
+
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 900;
+  src: url("../fonts/Inter-VariableFont_opsz,wght.ttf") format("truetype-variations");
+}

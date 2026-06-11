@@ -1,0 +1,111 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .text-card-text {
+    background-image: linear-gradient(
+      90deg,
+      #fdece8,
+      #f7edcf 58%,
+      #e4c082
+    );
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+}
+
+@layer base {
+  body {
+    @apply font-inter;
+  }
+}
+
+@layer components {
+  @keyframes diagonal-shimmer {
+    0% {
+      transform: translate(-150%, -150%);
+      opacity: 0;
+    }
+    20% {
+      opacity: 1;
+    }
+    80% {
+      opacity: 1;
+    }
+    100% {
+      transform: translate(150%, 150%);
+      opacity: 0;
+    }
+  }
+
+  .button-shimmer {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+  }
+
+  .button-shimmer::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+      135deg,
+      transparent 20%,
+      rgba(255, 255, 255, 0.15) 35%,
+      rgba(255, 255, 255, 0.6) 48%,
+      rgba(255, 255, 255, 0.8) 50%,
+      rgba(255, 255, 255, 0.6) 52%,
+      rgba(255, 255, 255, 0.15) 65%,
+      transparent 80%
+    );
+    transform: translate(-150%, -150%);
+    pointer-events: none;
+    z-index: 1;
+    will-change: transform, opacity;
+  }
+
+  .button-shimmer:hover::before {
+    animation: diagonal-shimmer 1.2s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+  }
+
+  .button-shimmer > span {
+    position: relative;
+    z-index: 2;
+  }
+}
+
+.swiper-wrapper {
+  padding-top: 10px !important;
+}
+
+@layer components {
+  @keyframes gradient-slide-diagonal {
+    0% {
+      background-position: 0% 0%;
+    }
+    100% {
+      background-position: 200% 200%;
+    }
+  }
+
+  .casino-card-border {
+    background: linear-gradient(
+      135deg,
+      #ffffff 0%,
+      #ffffff 17%,
+      #d59843 34%,
+      #d59843 50%,
+      #ffffff 67%,
+      #ffffff 84%,
+      #d59843 100%
+    );
+    background-size: 200% 200%;
+    background-position: 0% 0%;
+  }
+
+  .casino-card-border:hover {
+    animation: gradient-slide-diagonal 2s linear infinite;
+  }
+}
