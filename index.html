@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/src/assets/icons/logo.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="preload"
+      as="image"
+      type="image/webp"
+      href="/images/background/hero-400.webp"
+      fetchpriority="high"
+      media="(max-width: 767px)"
+    />
+    <link
+      rel="preload"
+      as="image"
+      type="image/webp"
+      imagesrcset="/images/background/hero-800.webp 800w, /images/background/hero-1280.webp 1280w, /images/background/hero-1920.webp 1920w, /images/background/hero-2560.webp 2560w, /images/background/hero.webp 5760w"
+      imagesizes="100vw"
+      fetchpriority="high"
+      media="(min-width: 768px)"
+    />
+    <meta name="robots" content="index, follow" />
+    <meta
+      name="description"
+      content="VIP Club — premium online casino and sportsbook. Play top slots, live casino, and bet on sports with fast payments, secure cashier, and VIP rewards."
+    />
+    <title>VIP CLUB</title>
+    <script src="https://cdn.logr-in.com/LogRocket.min.js" crossorigin="anonymous"></script>
+    <script>window.LogRocket && window.LogRocket.init('%VITE_LOGROCKET_APP_ID%');</script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
